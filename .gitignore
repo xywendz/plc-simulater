@@ -18,3 +18,4 @@ cmd/plc-simulater-gui/assets/*
 !internal/webui/dist/
 internal/webui/dist/*
 !internal/webui/dist/index.html
+.workbuddy-ai
